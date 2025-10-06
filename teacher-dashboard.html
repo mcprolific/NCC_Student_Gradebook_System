@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teacher Dashboard | EduGrade Pro</title>
+  <link rel="stylesheet" href="css/teacher.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="dashboard-container">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h2>EduGrade Pro</h2>
+      </div>
+      <nav>
+        <ul>
+          <li class="active"><a href="#" data-section="dashboard">Dashboard</a></li>
+          <li><a href="#" data-section="courses">Courses</a></li>
+          <li><a href="#" data-section="students">Students</a></li>
+          <li><a href="#" data-section="grades">Grades</a></li>
+          <li><a href="#" data-section="reports">Reports</a></li>
+          <li><a href="#" data-section="profile">Profile</a></li>
+          <li><a href="#" data-section="help">Help</a></li>
+          <li><a href="#" id="logout">Logout</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="main-header">
+        <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+        <h1>Teacher Dashboard</h1>
+        <div class="user-info">
+          <span id="teacherName">Welcome, Teacher</span>
+        </div>
+      </header>
+
+      <!-- Dynamic Section -->
+      <section id="contentArea">
+        <h2>Welcome, <span id="welcomeName">Teacher</span></h2>
+        <p>Manage your courses, students, and grades here!</p>
+
+        <div class="stats-container">
+          <div class="card">
+            <h3>Total Courses</h3>
+            <p id="courseCount">0</p>
+          </div>
+          <div class="card">
+            <h3>Total Students</h3>
+            <p id="studentCount">0</p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>
+      Email:
+      <a href="mailto:indexprolific@gmail.com">indexprolific@gmail.com</a> |
+      Phone: <a href="tel:+2348133274250">+234 813 327 4250</a>
+    </p>
+    <p>
+      Follow us:
+      <a href="https://web.facebook.com/IndexMcProlific/">Facebook</a> |
+      <a href="https://x.com/prolificmcp">Twitter</a> |
+      <a href="https://www.linkedin.com/in/mc-prolific-906a0b256/">LinkedIn</a> |
+      <a href="https://wa.me/2348133274250" target="_blank">WhatsApp</a> |
+      <a href="https://www.nairaland.com/mcprolific">Nairaland</a>
+    </p>
+    <p>
+      &copy; 2025
+      <a href="https://www.ncc.gov.ng/"><strong>NCC</strong></a>. All Rights Reserved.
+    </p>
+  </footer>
+
+  <script src="java/teacher.js"></script>
+</body>
+</html>
